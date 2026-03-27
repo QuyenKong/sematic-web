@@ -1,3 +1,11 @@
+//Download rmlmapper.jar from: https://github.com/RMLio/rmlmapper-java
+rml-demo/
+ ├── data.json
+ ├── data.csv
+ ├── mapping.ttl
+ ├── rmlmapper.jar
+ └── output.ttl
+
 // this command transfer to RML
 java -jar rmlmapper.jar -m mapping.ttl -o output.ttl
 
