@@ -1,0 +1,61 @@
+@base <http://example.com/> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+@prefix ex: <http://example.com/> .
+
+###################
+# 1. MAPPING SINH VIÊN
+###################
+<#StudentMapping>
+  rml:logicalSource [
+    rml:source "students.json" ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$.students[*]"
+  ];
+  rr:subjectMap [
+    rr:template "http://example.com/student/{id}" ;
+    rr:class ex:Student
+  ];
+  rr:predicateObjectMap [
+    rr:predicate ex:name ;
+    rr:objectMap [ rml:reference "name" ]
+  ].
+
+###################
+# 2. MAPPING QUAN HỆ (Fix URI)
+###################
+<#EnrollmentMapping>
+  rml:logicalSource [
+    rml:source "students.json" ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$.students[*]"
+  ];
+  rr:subjectMap [
+    rr:template "http://example.com/student/{id}"
+  ];
+  rr:predicateObjectMap [
+    rr:predicate ex:enrolledIn ;
+    rr:objectMap [
+      rml:reference "courses[*]" ;
+      # Quan trọng: Dùng template để biến "C1" thành URI đầy đủ
+      rr:template "http://example.com/course/{}" 
+    ]
+  ].
+
+###################
+# 3. MAPPING KHÓA HỌC
+###################
+<#CourseMapping>
+  rml:logicalSource [
+    rml:source "courses.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://example.com/course/{id}" ;
+    rr:class ex:Course
+  ];
+  rr:predicateObjectMap [
+    rr:predicate ex:courseName ;
+    rr:objectMap [ rml:reference "name" ]
+  ].

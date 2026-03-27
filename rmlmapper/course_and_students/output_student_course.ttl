@@ -1,0 +1,33 @@
+<http://example.com/course/C1> <http://example.com/courseName> "Semantic Web" .
+<http://example.com/course/C1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/Course> .
+<http://example.com/course/C10> <http://example.com/courseName> "Cloud Computing" .
+<http://example.com/course/C10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/Course> .
+<http://example.com/course/C2> <http://example.com/courseName> "Machine Learning" .
+<http://example.com/course/C2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/Course> .
+<http://example.com/course/C3> <http://example.com/courseName> "Database Systems" .
+<http://example.com/course/C3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/Course> .
+<http://example.com/course/C4> <http://example.com/courseName> "Computer Networks" .
+<http://example.com/course/C4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/Course> .
+<http://example.com/course/C5> <http://example.com/courseName> "Operating Systems" .
+<http://example.com/course/C5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/Course> .
+<http://example.com/course/C6> <http://example.com/courseName> "Artificial Intelligence" .
+<http://example.com/course/C6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/Course> .
+<http://example.com/course/C7> <http://example.com/courseName> "Data Mining" .
+<http://example.com/course/C7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/Course> .
+<http://example.com/course/C8> <http://example.com/courseName> "Software Engineering" .
+<http://example.com/course/C8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/Course> .
+<http://example.com/course/C9> <http://example.com/courseName> "Distributed Systems" .
+<http://example.com/course/C9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/Course> .
+<http://example.com/student/S1> <http://example.com/enrolledIn> "C1" .
+<http://example.com/student/S1> <http://example.com/enrolledIn> "C2" .
+<http://example.com/student/S1> <http://example.com/name> "Đinh Tiến Vũ" .
+<http://example.com/student/S1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/Student> .
+<http://example.com/student/S2> <http://example.com/enrolledIn> "C3" .
+<http://example.com/student/S2> <http://example.com/enrolledIn> "C4" .
+<http://example.com/student/S2> <http://example.com/enrolledIn> "C5" .
+<http://example.com/student/S2> <http://example.com/name> "Quyền Đức Công" .
+<http://example.com/student/S2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/Student> .
+<http://example.com/student/S3> <http://example.com/enrolledIn> "C10" .
+<http://example.com/student/S3> <http://example.com/enrolledIn> "C9" .
+<http://example.com/student/S3> <http://example.com/name> "Nguyễn Hải Đăng" .
+<http://example.com/student/S3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/Student> .

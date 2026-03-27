@@ -1,0 +1,19 @@
+{
+  "students": [
+    {
+      "id": "S1",
+      "name": "Đinh Tiến Vũ",
+      "courses": ["C1", "C2"]
+    },
+    {
+      "id": "S2",
+      "name": "Quyền Đức Công",
+      "courses": ["C3", "C4", "C5"]
+    },
+    {
+      "id": "S3",
+      "name": "Nguyễn Hải Đăng",
+      "courses": ["C9", "C10"]
+    }
+  ]
+}
