@@ -1,0 +1,16 @@
+// this command convert mapping file to .ttl
+yarrrml-parser -i mapping.yaml -o mapping.ttl 
+
+// this command transfer to RML
+java -jar rmlmapper.jar -m mapping.ttl -o output.ttl
+
+//Flow
+YARRRML (mapping.yaml)
+        ↓
+YARRRML Parser
+        ↓
+RML (mapping.ttl)
+        ↓
+RMLMapper
+        ↓
+RDF Output

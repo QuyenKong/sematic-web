@@ -1,0 +1,11 @@
+// this command transfer to RML
+java -jar rmlmapper.jar -m mapping.ttl -o output.ttl
+
+//Flow
+Input Data (CSV/JSON)
+        ↓
+Mapping (mapping.ttl)
+        ↓
+RMLMapper
+        ↓
+RDF Output (output.ttl)
