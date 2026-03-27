@@ -1,0 +1,9 @@
+<http://example.com/person/20242020M> <http://example.com/livesIn> "http://example.com/city/Ha Noi" .
+<http://example.com/person/20242020M> <http://example.com/name> "Đinh Tiến Vũ" .
+<http://example.com/person/20242020M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/Student> .
+<http://example.com/person/20242414M> <http://example.com/livesIn> "http://example.com/city/Ha Noi" .
+<http://example.com/person/20242414M> <http://example.com/name> "Nguyễn Hải Đăng" .
+<http://example.com/person/20242414M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/Student> .
+<http://example.com/person/20242423M> <http://example.com/livesIn> "http://example.com/city/Tuyen Quang" .
+<http://example.com/person/20242423M> <http://example.com/name> "Quyền Đức Công" .
+<http://example.com/person/20242423M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/Student> .

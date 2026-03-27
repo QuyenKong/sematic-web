@@ -1,0 +1,20 @@
+[
+  {
+    "id": "20242020M",
+    "name": "Đinh Tiến Vũ",
+    "city": "Ha Noi",
+    "hobbies": ["gaming", "music"]
+  },
+  {
+    "id": "20242423M",
+    "name": "Quyền Đức Công",
+    "city": "Tuyen Quang",
+    "hobbies": ["football", "travel"]
+  },
+  {
+    "id": "20242414M",
+    "name": "Nguyễn Hải Đăng",
+    "city": "Ha Noi",
+    "hobbies": ["coding", "reading"]
+  }
+]

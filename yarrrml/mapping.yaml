@@ -1,0 +1,13 @@
+prefixes:
+  ex: "http://example.com/"
+
+mappings:
+  student:
+    sources:
+      - ['data.json~jsonpath', '$[*]']
+
+    s: ex:person/$(id)
+    po:
+      - [a, ex:Student]
+      - [ex:name, $(name)]
+      - [ex:livesIn, ex:city/$(city)]
