@@ -1,3 +1,12 @@
+Download rmlmapper.jar from: https://github.com/RMLio/rmlmapper-java
+//structure
+rml-demo/
+ ├── data.json
+ ├── data.csv
+ ├── mapping.ttl
+ ├── rmlmapper.jar
+ └── output.ttl
+
 // this command convert mapping file to .ttl
 yarrrml-parser -i mapping.yaml -o mapping.ttl 
 
